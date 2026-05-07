@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="AspNetCore.HealthChecks.NpgSql" Version="8.0.2" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.9.0" />
+    <ProjectReference Include="../SagaFlow.Core/SagaFlow.Core.csproj" />
+    <ProjectReference Include="../SagaFlow.Persistence.EFCore/SagaFlow.Persistence.EFCore.csproj" />
+    <ProjectReference Include="../SagaFlow.Transport.RabbitMQ/SagaFlow.Transport.RabbitMQ.csproj" />
+  </ItemGroup>
+</Project>
